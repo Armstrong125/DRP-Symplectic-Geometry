@@ -22,4 +22,6 @@ I wrote the "Cotangent Bundle Examples" section of the final poster, including c
   [Available online](https://people.math.ethz.ch/~acannas/Papers/lsg.pdf)
 
 ## Group Photo
-![Group Photo at the DRP posters fair, Imperial College London, 14 January 2026](27829.JPG)
+![Group Photo at the DRP posters fair, Imperial College London, 14 January 2026](27829.JPG)  
+
+*Our DRP group at the poster fair, Imperial College London, 14 January 2026. I am on the far right.*

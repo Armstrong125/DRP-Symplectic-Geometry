@@ -12,7 +12,7 @@ The original project outline, proposed topics and reading plan can be found in [
 ## Poster
 [View the final poster](DRP-poster.pdf). 
 
-I wrote the "Cotangent Bundle Examples" section of the final poster, including creating two commutative diagrams.
+I wrote the "Cotangent Bundle Examples" section of the final poster, including creating two commutative diagrams
 
 ## References
 - Loring W. Tu, *An Introduction to Manifolds*, 2nd edition, Springer.

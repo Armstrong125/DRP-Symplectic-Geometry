@@ -13,8 +13,9 @@ The original project outline, proposed topics and reading plan can be found in [
 
 [View the final poster](DRP-poster.pdf)
 
-## Main Reference
+## References
+- Loring W. Tu, *An Introduction to Manifolds*, 2nd edition, Springer.
+  Main reference for smooth manifolds and differential forms.
 
-Ana Cannas da Silva, *Lectures on Symplectic Geometry*, Lecture Notes in Mathematics, vol. 1764, Springer.
-
-[Available online](https://people.math.ethz.ch/~acannas/Papers/lsg.pdf)
+- Ana Cannas da Silva, *Lectures on Symplectic Geometry*, Lecture Notes in Mathematics, vol. 1764, Springer.
+  [Available online](https://people.math.ethz.ch/~acannas/Papers/lsg.pdf)

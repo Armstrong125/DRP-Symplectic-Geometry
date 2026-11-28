@@ -1,6 +1,6 @@
 # An Introduction to Symplectic Geometry
 
-This repository contains the final poster from **An Introduction to Symplectic Geometry**, a Directed Reading Programme (DRP) project at **Imperial College London** during the **2025–26 academic year**, led by **Atif Sarwar Sayed**, an MSc student.
+This repository contains the final poster from **An Introduction to Symplectic Geometry**, a Directed Reading Programme (DRP) at **Imperial College London** during the **2025–26 academic year**, led by **Atif Sarwar Sayed**, an MSc student.
 
 We began by studying the necessary background in smooth manifolds through Loring Tu's *An Introduction to Manifolds*, with a particular focus on differential forms. We then explored introductory symplectic geometry through reading and giving lectures in turn, using Ana Cannas da Silva’s *Lectures on Symplectic Geometry* as our main reference.
 

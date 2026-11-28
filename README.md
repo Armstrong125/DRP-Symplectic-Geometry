@@ -20,3 +20,6 @@ I wrote the "Cotangent Bundle Examples" section of the final poster, including c
 
 - Ana Cannas da Silva, *Lectures on Symplectic Geometry*, Lecture Notes in Mathematics, vol. 1764, Springer.
   [Available online](https://people.math.ethz.ch/~acannas/Papers/lsg.pdf)
+
+## Group Photo
+![Group Photo at the DRP posters fair, Imperial College London, 14 January 2026]

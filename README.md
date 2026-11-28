@@ -4,7 +4,7 @@ This repository contains the final poster from **An Introduction to Symplectic G
 
 We began by studying the necessary background in smooth manifolds through Loring Tu's *An Introduction to Manifolds*, with a particular focus on differential forms. We then explored introductory symplectic geometry, including symplectic manifolds, symplectomorphisms, cotangent bundles, Lagrangian submanifolds, using Ana Cannas da Silva’s *Lectures on Symplectic Geometry* as our main reference. We took turns preparing and giving lectures, followed by group discussions.
 
-The project culminated in a poster summarising our learning, which we presented at the final DRP presentation.
+The project culminated in a poster summarising our learning, which we presented at the final DRP poster fair.
 
 ## Project Proposal
 The original project outline, proposed topics and reading plan can be found [here](ass25_DRP_Proposal.pdf), written by Atif Sarwar Sayed.

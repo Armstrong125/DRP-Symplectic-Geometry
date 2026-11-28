@@ -10,7 +10,7 @@ The project culminated in a poster summarising our learning, which we presented 
 The original project outline, proposed topics and reading plan can be found in [here](ass25_DRP_Proposal.pdf), written by Atif Sarwar Sayed.
 
 ## Poster
-[View the final poster](DRP-poster.pdf)
+[View the final poster](DRP-poster.pdf). 
 I wrote the "Cotangent Bundle Examples" section of the final poster, including creating two commutative diagrams.
 
 ## References
